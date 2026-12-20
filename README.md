@@ -3,7 +3,7 @@
 Personal portfolio website & Admin CMS berbasis **Laravel**, **Tailwind CSS**, dan **MySQL** untuk menampilkan proyek, kategori, teknologi, keahlian, dan pesan kontak.
 
 ## Video UAS
-- Video demo UAS: `<isi-link-youtube-atau-gdrive-setelah-upload>`
+- Video demo UAS: `https://drive.google.com/drive/folders/1JQOrEj2N8y02QrrYi44C3VDa2ApPOpaD?usp=sharing`
 
 ## Fitur Utama
 - Halaman publik: Home, About, Skills, Projects (search, filter kategori, pagination server-side 6 item/halaman), Project Detail, dan Contact.
@@ -34,9 +34,9 @@ Personal portfolio website & Admin CMS berbasis **Laravel**, **Tailwind CSS**, d
    php artisan queue:work
    ```
 
-## Akun Admin Contoh
+## Akun Admin
 - URL Login: `/admin/login`
-- Sesuaikan dengan user yang dibuat oleh seeder lokal (jangan menyimpan password asli production di repository).
+- Menyesuaikan dengan user yang dibuat oleh seeder lokal.
 
 ## Daftar Endpoint API
 | Method | Endpoint | Keterangan |
