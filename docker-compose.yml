@@ -1,0 +1,36 @@
+services:
+  app:
+    image: php:8.3-cli
+    container_name: arya_portfolio_app
+    working_dir: /var/www/html
+    volumes:
+      - ./:/var/www/html
+    ports:
+      - "8000:8000"
+    command: php artisan serve --host=0.0.0.0 --port=8000
+    depends_on:
+      - db
+
+  queue:
+    image: php:8.3-cli
+    container_name: arya_portfolio_queue
+    working_dir: /var/www/html
+    volumes:
+      - ./:/var/www/html
+    command: php artisan queue:work --tries=3
+    depends_on:
+      - db
+
+  db:
+    image: mysql:8.0
+    container_name: arya_portfolio_db
+    environment:
+      MYSQL_DATABASE: arya_portfolio
+      MYSQL_ROOT_PASSWORD: secret
+    ports:
+      - "3307:3306"
+    volumes:
+      - mysql_data:/var/lib/mysql
+
+volumes:
+  mysql_data:
